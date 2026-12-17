@@ -62,3 +62,9 @@ Las fotos de `img/` son de la carpeta "German - Camara" (Sicilia, septiembre 202
 ## Equipo
 
 - Las fotos del equipo están en `img/equipo/`. Para cambiar una, reemplazá el archivo con el mismo nombre.
+
+## Italiano
+
+La versión en italiano está en la carpeta `it/` (`it/index.html` y `it/equipo.html`). El botón ES | IT del encabezado cambia de idioma y recuerda la elección. Si el navegador del visitante está en italiano y nunca eligió idioma, entra directo a la versión italiana.
+
+Si cambiás un texto en español, avisá para regenerar también la versión italiana.

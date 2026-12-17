@@ -24,6 +24,13 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(245,239,228,.92);bac
 .nav ul a{text-decoration:none;opacity:.8}.nav ul a:hover{opacity:1;color:var(--pink)}
 .btn{display:inline-flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:10px 16px;border-radius:999px;background:var(--pink);color:#fff}
 @media (max-width:760px){.nav ul{display:none}}
+.lang{display:flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;font-weight:700;font-size:13px;letter-spacing:.06em;flex:none}
+.lang a{padding:7px 11px;text-decoration:none;color:var(--ink)}
+.lang a[aria-current]{background:var(--ink);color:var(--cream)}
+.navr{display:flex;align-items:center;gap:12px}
+.navr .btn{white-space:nowrap}
+@media (max-width:480px){.navr .btn{display:none}}
+
 
 .head{position:relative;color:#fff;padding:140px 0 90px;overflow:hidden}
 .head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
@@ -73,6 +80,9 @@ footer{background:var(--ink);color:#8f887c;font-size:13px;padding:0 0 40px;text-
     fbq('track', 'PageView');
   </script>
   <!-- End Meta Pixel Code -->
+<link rel="alternate" hreflang="es" href="https://saltovivo.com/equipo.html">
+<link rel="alternate" hreflang="it" href="https://saltovivo.com/it/equipo.html">
+<link rel="icon" href="/favicon.ico">
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2048605168775531&ev=PageView&noscript=1"/></noscript>
@@ -87,7 +97,7 @@ footer{background:var(--ink);color:#8f887c;font-size:13px;padding:0 0 40px;text-
       <li><a href="equipo.html" style="color:var(--pink);opacity:1">Equipo</a></li>
       <li><a href="index.html#patagonia">Patagonia 2027</a></li>
     </ul>
-    <a class="btn" href="index.html#patagonia">Quiero ir</a>
+    <div class="navr"><div class="lang" role="group" aria-label="Idioma / Lingua"><a href="equipo.html" hreflang="es" lang="es" aria-current="true">ES</a><a href="it/equipo.html" hreflang="it" lang="it">IT</a></div><a class="btn" href="index.html#patagonia">Quiero ir</a></div>
   </div>
 </header>
 
@@ -186,5 +196,14 @@ footer{background:var(--ink);color:#8f887c;font-size:13px;padding:0 0 40px;text-
   </div>
 </section>
 <footer>© 2026 El Año del Salto</footer>
+<script>
+(function(){
+  try{
+    var cur=document.documentElement.lang, pref=localStorage.getItem('salto-lang');
+    document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('salto-lang',a.getAttribute('hreflang'))}catch(e){}; if(location.hash) a.href=a.getAttribute('href')+location.hash;});});
+    if(!pref && cur==='es' && /^it/i.test(navigator.language||'')){ var t=document.querySelector('.lang a[hreflang=it]'); if(t) location.replace(t.getAttribute('href')+location.hash); }
+  }catch(e){}
+})();
+</script>
 </body>
 </html>

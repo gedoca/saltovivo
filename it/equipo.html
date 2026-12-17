@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team 2026 · El Año del Salto</title>
+<meta name="description" content="Le persone che hanno accompagnato la prima edizione di El Año del Salto in Sicilia, settembre 2026.">
+<meta property="og:image" content="https://saltovivo.com/img/teatro-siracusa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F5EFE4;--cream-2:#EDE4D3;--ink:#161514;--ink-2:#3a3733;--pink:#FF2E88;--green:#3DDC4A;--yellow:#FFE24A;--sky:#3FB8F5;--marker:'Permanent Marker',cursive;--sans:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink)}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(245,239,228,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(22,21,20,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.nav img{height:42px;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.8}.nav ul a:hover{opacity:1;color:var(--pink)}
+.btn{display:inline-flex;align-items:center;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:10px 16px;border-radius:999px;background:var(--pink);color:#fff}
+@media (max-width:760px){.nav ul{display:none}}
+.lang{display:flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;font-weight:700;font-size:13px;letter-spacing:.06em;flex:none}
+.lang a{padding:7px 11px;text-decoration:none;color:var(--ink)}
+.lang a[aria-current]{background:var(--ink);color:var(--cream)}
+.navr{display:flex;align-items:center;gap:12px}
+.navr .btn{white-space:nowrap}
+@media (max-width:480px){.navr .btn{display:none}}
+
+
+.head{position:relative;color:#fff;padding:140px 0 90px;overflow:hidden}
+.head img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.head::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.7))}
+.head .wrap{position:relative;z-index:2}
+.head .eyebrow{color:var(--yellow)}
+.head h1{font-family:var(--marker);font-weight:400;font-size:clamp(54px,9vw,120px);line-height:.95;margin:10px 0 16px}
+.head p{max-width:640px;font-size:20px}
+
+.sec{padding:90px 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{background:#fff;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;border-top:6px solid var(--pink)}
+.card:nth-child(4n+2){border-color:var(--sky)}.card:nth-child(4n+3){border-color:var(--green)}.card:nth-child(4n+4){border-color:var(--yellow)}
+.ph{width:112px;height:112px;border-radius:50%;overflow:hidden;background:var(--cream-2);flex:none}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.ini{display:grid;place-items:center;font-family:var(--marker);font-size:40px;color:#fff;background:var(--pink)}
+.card h2{font-size:23px;line-height:1.2}
+.role{font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.from{font-size:15px;color:var(--ink-2)}
+.card p.bio{font-size:16px;color:var(--ink-2)}
+.card a.ig{margin-top:auto;font-size:14px;font-weight:700;text-decoration:none;color:var(--pink)}
+@media (max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.grid{grid-template-columns:1fr}}
+
+.collab{background:var(--cream-2)}
+.collab .grid .card{border-color:var(--green)}
+h3.t{font-family:var(--marker);font-weight:400;font-size:clamp(38px,5vw,58px);line-height:1;margin-top:8px}
+.lead{max-width:680px;color:var(--ink-2);margin-top:10px}
+
+.cta{background:var(--ink);color:var(--cream);text-align:center;padding:90px 0}
+.cta h3{font-family:var(--marker);font-weight:400;font-size:clamp(36px,5vw,60px);line-height:1}
+.cta p{margin:14px auto 26px;max-width:560px;color:#cfc7b8}
+.cta .btn{font-size:15px;padding:14px 22px}
+footer{background:var(--ink);color:#8f887c;font-size:13px;padding:0 0 40px;text-align:center}
+</style>
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '2048605168775531');
+    fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+<link rel="alternate" hreflang="es" href="https://saltovivo.com/equipo.html">
+<link rel="alternate" hreflang="it" href="https://saltovivo.com/it/equipo.html">
+<link rel="icon" href="/favicon.ico">
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2048605168775531&ev=PageView&noscript=1"/></noscript>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html"><img src="../img/logo.png" alt="El Año del Salto" width="150" height="45"></a>
+    <ul>
+      <li><a href="index.html#video">Il video</a></li>
+      <li><a href="index.html#semanas">Sicilia 2026</a></li>
+      <li><a href="index.html#voces">Voci</a></li>
+      <li><a href="equipo.html" style="color:var(--pink);opacity:1">Team</a></li>
+      <li><a href="index.html#patagonia">Patagonia 2027</a></li>
+    </ul>
+    <div class="navr"><div class="lang" role="group" aria-label="Idioma / Lingua"><a href="../equipo.html" hreflang="es" lang="es">ES</a><a href="equipo.html" hreflang="it" lang="it" aria-current="true">IT</a></div><a class="btn" href="index.html#patagonia">Voglio partire</a></div>
+  </div>
+</header>
+
+<section class="head">
+  <img src="../img/teatro-siracusa.jpg" alt="Il team e i ragazzi di El Año del Salto al teatro greco di Siracusa">
+  <div class="wrap">
+    <span class="eyebrow">Sicilia · Settembre 2026</span>
+    <h1>Il team 2026</h1>
+    <p>Le persone che hanno accompagnato la prima edizione di El Año del Salto: educatori, accompagnatori e artisti da Argentina, Italia, Messico e Colombia.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <span class="eyebrow">Mentori e coordinamento</span>
+    <div class="grid">
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/ger.png" alt="German Doin"></div>
+        <div class="role">Fondatore e accompagnatore</div>
+        <h2>German Doin</h2>
+        <div class="from">Argentina</div>
+        <p class="bio">Counsellor Gestalt-Transpersonale e formatore di educatori. Regista de La Educación Prohibida e fondatore di El Año del Salto.</p>
+        <a class="ig" href="https://www.instagram.com/german.doin/" target="_blank" rel="noopener">Instagram →</a>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/paolo.png" alt="Paolo Mai"></div>
+        <div class="role">Maestro e formatore</div>
+        <h2>Paolo Mai</h2>
+        <div class="from">Italia</div>
+        <p class="bio">Autore e maestro. Coordinatore dell’Accademia della Pedagogia Viva e delegato italiano della RIEEB.</p>
+        <a class="ig" href="https://www.instagram.com/paolomai1/" target="_blank" rel="noopener">Instagram →</a>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/loredana.png" alt="Loredana Battaglia"></div>
+        <div class="role">Terapeuta ed educatrice</div>
+        <h2>Loredana Battaglia</h2>
+        <div class="from">Italia</div>
+        <p class="bio">Orientatrice dello sviluppo e pedagogista clinica. Cofondatrice di FuoriLuogo Sentieri Arcobaleno APS.</p>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/moni.png" alt="Mónica González"></div>
+        <div class="role">Pedagogista e facilitatrice</div>
+        <h2>Mónica González</h2>
+        <div class="from">Messico</div>
+        <p class="bio">Facilitatrice di processi di apprendimento in adolescenza. Cofondatrice di Alas, in Messico.</p>
+        <a class="ig" href="https://www.instagram.com/monica_g73/" target="_blank" rel="noopener">Instagram →</a>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/keka.png" alt="Angélica García"></div>
+        <div class="role">Psicologa ed educatrice</div>
+        <h2>Angélica García</h2>
+        <div class="from">Colombia</div>
+        <p class="bio">Psicologa dell’infanzia e dell’adolescenza ed educatrice. Fondatrice di A-Prender, in Colombia.</p>
+        <a class="ig" href="https://www.instagram.com/garciamartinez.angelica/" target="_blank" rel="noopener">Instagram →</a>
+      </article>
+
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/cintia.jpg" alt="Cintia Alegre"></div>
+        <div class="role">Psicologa sociale e artista</div>
+        <h2>Cintia Alegre</h2>
+        <div class="from">Argentina</div>
+        <p class="bio">Psicologa sociale e artista. Insegnante di canto ed esplorazione vocale: la voce come via di conoscenza di sé.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec collab">
+  <div class="wrap">
+    <span class="eyebrow">Collaborazione</span>
+    <h3 class="t">L’hanno reso possibile anche</h3>
+    <p class="lead">Persone che hanno messo il loro tempo e il loro mestiere nella prima edizione.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ph"><img src="../img/equipo/greta.jpg" alt="Greta Orengo"></div>
+        <div class="role">Collaboratrice</div>
+        <h2>Greta Orengo</h2>
+        <div class="from">Italia</div>
+        <p class="bio">Collaboratrice di El Año del Salto nell’edizione Sicilia 2026.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h3>Vuoi far parte del team 2027?</h3>
+    <p>Cerchiamo volontari, conduttori di laboratori e partner per la Patagonia, ottobre 2027.</p>
+    <a class="btn" href="index.html#patagonia">Partecipa</a>
+  </div>
+</section>
+<footer>© 2026 El Año del Salto</footer>
+<script>
+(function(){
+  try{
+    var cur=document.documentElement.lang, pref=localStorage.getItem('salto-lang');
+    document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('salto-lang',a.getAttribute('hreflang'))}catch(e){}; if(location.hash) a.href=a.getAttribute('href')+location.hash;});});
+    if(!pref && cur==='es' && /^it/i.test(navigator.language||'')){ var t=document.querySelector('.lang a[hreflang=it]'); if(t) location.replace(t.getAttribute('href')+location.hash); }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

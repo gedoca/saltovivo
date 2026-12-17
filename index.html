@@ -51,14 +51,21 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(245,239,228,.92);bac
 .btn.pink{background:var(--pink);border-color:var(--pink);color:#fff}
 .btn.ghost{background:transparent;color:inherit}
 .btn.small{padding:10px 16px;font-size:13px}
+.lang{display:flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden;font-weight:700;font-size:13px;letter-spacing:.06em;flex:none}
+.lang a{padding:7px 11px;text-decoration:none;color:var(--ink)}
+.lang a[aria-current]{background:var(--ink);color:var(--cream)}
+.navr{display:flex;align-items:center;gap:12px}
+.navr .btn{white-space:nowrap}
+@media (max-width:480px){.navr .btn{display:none}}
+
 @media (max-width:860px){.nav ul{display:none}}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.72) 100%)}
-.hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
-.hero h1{font-family:var(--marker);font-size:clamp(64px,12vw,168px);line-height:.9;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero{position:relative;min-height:max(92vh,66vw);display:flex;align-items:flex-start;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,0) 70%)}
+.hero .wrap{position:relative;z-index:2;padding-top:56px;width:100%}
+.hero h1{font-family:var(--marker);font-size:clamp(56px,9vw,128px);line-height:.9;text-shadow:0 4px 30px rgba(0,0,0,.35)}
 .hero h1 .dot{color:var(--pink)}
 .hero p.lead{font-size:clamp(19px,2.1vw,24px);max-width:720px;margin:18px 0 30px;text-shadow:0 2px 14px rgba(0,0,0,.45)}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
@@ -250,6 +257,9 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
     fbq('track', 'PageView');
   </script>
   <!-- End Meta Pixel Code -->
+<link rel="alternate" hreflang="es" href="https://saltovivo.com/">
+<link rel="alternate" hreflang="it" href="https://saltovivo.com/it/">
+<link rel="icon" href="/favicon.ico">
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2048605168775531&ev=PageView&noscript=1"/></noscript>
@@ -282,7 +292,7 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
       <li><a href="equipo.html">Equipo</a></li>
       <li><a href="#patagonia">Patagonia 2027</a></li>
     </ul>
-    <a class="btn pink small" href="#patagonia">Quiero ir</a>
+    <div class="navr"><div class="lang" role="group" aria-label="Idioma / Lingua"><a href="./" hreflang="es" lang="es" aria-current="true">ES</a><a href="it/" hreflang="it" lang="it">IT</a></div><a class="btn pink small" href="#patagonia">Quiero ir</a></div>
   </div>
 </header>
 
@@ -290,7 +300,7 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
 
 <!-- ================= HERO ================= -->
 <section class="hero">
-  <img src="img/bandera-crater.jpg" alt="El grupo de El Año del Salto con la bandera pintada con sus manos, en el cráter del volcán de Vulcano, islas Eolias">
+  <img src="img/portada.jpg" alt="Todo el grupo de El Año del Salto sentado en la ladera del Etna, con el volcán humeante detrás">
   <div class="wrap">
     <span class="tag">Sicilia 2026 · Hecho</span>
     <h1>Saltamos<span class="dot">.</span></h1>
@@ -374,40 +384,40 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
         <div class="w-num">Semana 1</div>
         <h3>Identidad</h3>
         <div class="q">¿Quién soy?</div>
-        <p>Llegamos desde cuatro países y no nos conocíamos. Primeras rondas, mapas del cuerpo, escritura y las primeras noches de fogón. El grupo empieza a ser grupo.</p>
+        <p>Llegamos desde cuatro países y no nos conocíamos. Lo primero fue encontrar una forma de ser juntos: acordar reglas para convivir, aprender a tomar decisiones entre todos y organizarnos para cocinar, comer y cuidar la casa. Primeras rondas, mapas del cuerpo y las primeras noches de fogón.</p>
         <div class="voice">“Los primeros tres días quería volver a casa. El cuarto decidí que no quería volver nunca más.”<span>Iván, España</span></div>
       </div>
     </div>
 
     <div class="week">
-      <div class="w-img"><img src="img/teatro-siracusa.jpg" alt="El grupo en el teatro griego de Siracusa" loading="lazy"></div>
+      <div class="w-img tall"><img src="img/salto-semana2.jpg" alt="Un joven se tira de cabeza desde la roca al mar mientras sus compañeros esperan su turno" loading="lazy" style="object-position:center 35%"></div>
       <div>
         <div class="w-num">Semana 2</div>
         <h3>Raíces</h3>
         <div class="q">¿De dónde vengo?</div>
-        <p>Historia familiar y genealogía personal, y un viaje a las raíces del Mediterráneo: el teatro griego y las cuevas de Siracusa, atardeceres en Ortigia.</p>
-        <div class="voice">“Me cambió la vida. Le agradezco a la Daniela del pasado haber elegido venir y no seguir la corriente.”<span>Daniela, 18, Colombia</span></div>
+        <p>La semana empezó con el salto desde la roca al mar: la decisión de conocerse, de mirar adentro, de empezar a ser adulto. Después, historia familiar y genealogía personal, y un viaje a las raíces del Mediterráneo: el teatro griego y las cuevas de Siracusa, atardeceres en Ortigia.</p>
+        <div class="voice">“El salto desde la roca fue sentir la libertad de verdad.”<span>Baltasar, 16, Colombia</span></div>
       </div>
     </div>
 
     <div class="week">
-      <div class="w-img tall"><img src="img/salto-roca.jpg" alt="Un salto de cabeza desde una roca volcánica al mar" loading="lazy" style="object-position:center 30%"></div>
+      <div class="w-img tall"><img src="img/amigos-ortigia.jpg" alt="Dos amigos miran el atardecer sobre el mar en Ortigia" loading="lazy" style="object-position:center 40%"></div>
       <div>
         <div class="w-num">Semana 3</div>
         <h3>Vínculos</h3>
         <div class="q">¿Con quién estoy?</div>
-        <p>Convivir de verdad: cocinar, decidir y resolver juntos. El mar de Aci Trezza, los saltos desde la roca y la confianza que se construye cuando alguien te espera abajo.</p>
-        <div class="voice">“Aquí no se crean compañeros, se crea familia.”<span>Diego, 15</span></div>
+        <p>Viajar juntos, explorar juntos, acampar juntos. Fuimos de isla en isla por las Eolias hasta una isla lejana y subimos al cráter de Vulcano entre fumarolas. La confianza se construye en el camino, cuando el grupo se mueve como uno.</p>
+        <div class="voice">“Nunca había salido de México. Subir el volcán fue reafirmar el coraje y la determinación que tengo.”<span>Abby, México</span></div>
       </div>
     </div>
 
     <div class="week">
-      <div class="w-img"><img src="img/ritual-bosque.jpg" alt="Ritual de cierre en el bosque: una joven con capa y una mentora con una vela frente a una diana" loading="lazy"></div>
+      <div class="w-img"><img src="img/arco-bosque.jpg" alt="Una joven tensa el arco en el bosque, acompañada por un mentor" loading="lazy"></div>
       <div>
         <div class="w-num">Semana 4</div>
         <h3>Visión</h3>
         <div class="q">¿Hacia dónde voy?</div>
-        <p>Subida al cráter de Vulcano, ritual de arquería en el bosque y una pregunta final: qué me llevo y hacia dónde apunto. Después, la despedida.</p>
+        <p>Volvimos a la base del Etna para cerrar el ciclo: meditaciones, preguntas hacia adentro y herramientas para el movimiento que va hacia adelante. En el bosque, el ritual de arquería: como Ulises en la Odisea, que al volver a Ítaca tensa el arco que nadie más puede tensar y así se reconoce, cada uno apunta hacia su propio regreso y su próximo destino. Después, la despedida.</p>
         <div class="voice">“Soy más fuerte de lo que pensaba.”<span>Camila, 17</span></div>
       </div>
     </div>
@@ -423,12 +433,12 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
     <div class="vgrid">
       <div class="vcard"><p>“Llegó alguien muy perdido, muy resentido con el mundo, y se va alguien que está en paz.”</p><div class="who">Baltasar, 16 · Colombia</div></div>
       <div class="vcard"><p>“En la escuela el profesor se sienta del otro lado. Aquí, lo primero que hicieron fue abrazarme.”</p><div class="who">Elder, 18 · Italia <span class="it">trad. del italiano</span></div></div>
-      <div class="vcard"><p>“El salto desde la roca fue sentir la libertad de verdad.”</p><div class="who">Baltasar, 16 · Colombia</div></div>
+      <div class="vcard"><p>“Me cambió la vida. Le agradezco a la Daniela del pasado haber elegido venir y no seguir la corriente.”</p><div class="who">Daniela, 18 · Colombia</div></div>
       <div class="vcard"><p>“Venía con nervios de conocer a gente nueva, y al final me encantó conocer a personas de diferentes lugares del mundo.”</p><div class="who">Camila, 17</div></div>
       <div class="vcard"><p>“No cambié: crecí.”</p><div class="who">Elder, 18 · Italia <span class="it">trad. del italiano</span></div></div>
       <div class="vcard"><p>“Los adultos más increíbles que conocí.”</p><div class="who">Aila, 17 · Italia <span class="it">trad. del italiano</span></div></div>
       <div class="vcard"><p>“Aprendí a quererme.”</p><div class="who">Daniela, 18 · Colombia</div></div>
-      <div class="vcard"><p>“Nunca había salido de México. Subir el volcán fue reafirmar el coraje y la determinación que tengo.”</p><div class="who">Abby · México</div></div>
+      <div class="vcard"><p>“Aquí no se crean compañeros, se crea familia.”</p><div class="who">Diego, 15</div></div>
       <div class="vcard"><p>“Una chispa que enciende un fuego mucho más grande.”</p><div class="who">Iván · España</div></div>
       <div class="vcard"><p>“Redescubrí que podía soñar.”</p><div class="who">Caterina · Italia <span class="it">trad. del italiano</span></div></div>
       <div class="vcard"><p>“Se tiene que vivir más que contar. Si no hubiera venido, me hubiera arrepentido un montón.”</p><div class="who">Sara, 18 · México</div></div>
@@ -695,6 +705,15 @@ footer .legal{margin-top:40px;font-size:13px;opacity:.6}
       })
       .finally(function(){ btn.disabled = false; btn.textContent = T[sel.value][2]; });
   });
+})();
+</script>
+<script>
+(function(){
+  try{
+    var cur=document.documentElement.lang, pref=localStorage.getItem('salto-lang');
+    document.querySelectorAll('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('salto-lang',a.getAttribute('hreflang'))}catch(e){}; if(location.hash) a.href=a.getAttribute('href')+location.hash;});});
+    if(!pref && cur==='es' && /^it/i.test(navigator.language||'')){ var t=document.querySelector('.lang a[hreflang=it]'); if(t) location.replace(t.getAttribute('href')+location.hash); }
+  }catch(e){}
 })();
 </script>
 </body>
