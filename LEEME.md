@@ -32,7 +32,8 @@ function doPost(e) {
     sheet.appendRow(['Fecha', 'Interés', 'Nombre', 'Email', 'País', 'Perfil', 'Mensaje', 'Origen', 'WhatsApp']);
   }
   var p = e.parameter;
-  sheet.appendRow([new Date(), p.interes, p.nombre, p.email, p.pais, p.perfil, p.mensaje, p.origen, p.whatsapp]);
+  var wa = p.whatsapp ? "'" + p.whatsapp : '';  // el apóstrofo evita que Sheets lea "+57..." como fórmula
+  sheet.appendRow([new Date(), p.interes, p.nombre, p.email, p.pais, p.perfil, p.mensaje, p.origen, wa]);
   return ContentService.createTextOutput('ok');
 }
 ```
