@@ -29,10 +29,10 @@ GitHub Pages no guarda datos, así que los correos van a una Google Sheet tuya m
 function doPost(e) {
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow(['Fecha', 'Interés', 'Nombre', 'Email', 'País', 'Perfil', 'Mensaje', 'Origen']);
+    sheet.appendRow(['Fecha', 'Interés', 'Nombre', 'Email', 'País', 'Perfil', 'Mensaje', 'Origen', 'WhatsApp']);
   }
   var p = e.parameter;
-  sheet.appendRow([new Date(), p.interes, p.nombre, p.email, p.pais, p.perfil, p.mensaje, p.origen]);
+  sheet.appendRow([new Date(), p.interes, p.nombre, p.email, p.pais, p.perfil, p.mensaje, p.origen, p.whatsapp]);
   return ContentService.createTextOutput('ok');
 }
 ```
